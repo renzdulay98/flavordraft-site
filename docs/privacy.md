@@ -1,6 +1,6 @@
 # FlavorDraft Privacy Policy
 
-**Effective date: October 4, 2026**
+**Effective date: December 20, 2026**
 
 FlavorDraft (“FlavorDraft,” “we,” “us,” or “our”) is a recipe capture, organization, and cooking-assistance app. This Privacy Policy explains what information FlavorDraft processes, why we process it, how it is shared, how long it is kept, and the choices available to you.
 
@@ -66,17 +66,33 @@ Photos you add yourself, such as images selected from your photo library, captur
 
 User-provided images are treated separately from third-party source thumbnails and covers.
 
+### Stock photos
+
+When you look for a stock photo for a recipe, the dish name you search for is sent through FlavorDraft's servers to Pexels, which returns matching photos. Nothing else about you or the recipe is sent with it.
+
 ### AI features
 
-When you use AI-powered features, FlavorDraft may send the information needed to complete your request to an AI service provider. Depending on the feature, this may include:
+FlavorDraft's AI features are importing a recipe from a link or a shared post, scanning a recipe page or a package, Recreate a Dish, Draft with AI, and AI recipe photos. **FlavorDraft asks for your permission before any of them shares anything for the first time**, and you can withdraw it at any time under Settings, AI & privacy. Without it, nothing is sent to an AI service provider, and your recipes, collections, Meal Plan, grocery list and every other feature work as before.
 
-- recipe text and structured recipe fields;
-- the recipe source material needed for extraction;
-- images or selected visual information you explicitly provide or import;
-- your chat message or instruction;
-- the current recipe context needed to answer or propose a change.
+When you use one of these features, FlavorDraft's servers send what is needed to complete your request to an AI service provider: OpenAI or Google (see section 3). Depending on the feature, this includes:
+
+- the link you import, and the content at that link: the web page, or the post's caption, video, audio or photos; when you share a page from Safari, that page;
+- photographs you take or choose: recipe pages, packaging, or a photograph of a dish for Recreate a Dish;
+- the description you write for Recreate a Dish, and the choices you make for a recipe FlavorDraft drafts for you (in Recreate a Dish, or from photographs of a package), such as a diet, restrictions, servings and ingredients to leave out;
+- the recipe you are working on in Draft with AI, your message and the earlier messages in that conversation;
+- a recipe's title and up to five of its ingredients, to draw an AI recipe photo.
+
+FlavorDraft does not send your name, email address or account identifier to these providers with your request.
 
 AI processing is used to provide features such as recipe extraction, recipe clarification, suggested modifications, and conversational recipe assistance.
+
+### Nutrition estimates
+
+Where FlavorDraft offers nutrition estimates, the ingredient lines and servings of the recipe are sent to FlavorDraft's own servers, which work the estimate out from the U.S. Department of Agriculture's food data. No AI service provider is involved, nothing about the recipe is kept on the servers, and the estimate is kept on your device.
+
+### A device identifier for free AI credits
+
+FlavorDraft includes a number of free AI credits each week. So that deleting and reinstalling the app, or starting again as a new guest, does not refill them, the app keeps a random identifier for your iPhone in its Keychain and, when FlavorDraft's servers ask for one, a token from Apple's DeviceCheck service. Both are sent only to FlavorDraft's own servers, with a request for your AI credit balance. FlavorDraft keeps a one-way hash of the identifier, not the identifier itself; asks Apple whether this iPhone's free credits have begun before, and may ask Apple to remember that they have; and records which AI features were used on this iPhone and when, never what was sent. These are used only to count free credits and to prevent abuse — never for advertising or tracking — and are not shared with Meta or with AI service providers.
 
 ### Subscription and purchase information
 
@@ -136,19 +152,23 @@ FlavorDraft uses Supabase for backend services such as authentication/session su
 
 ### Apple
 
-Apple provides App Store distribution, in-app purchase and subscription billing, notification infrastructure, and Sign in with Apple where you choose to use it.
+Apple provides App Store distribution, in-app purchase and subscription billing, notification infrastructure, and Sign in with Apple where you choose to use it. FlavorDraft also uses Apple's DeviceCheck service to count free AI credits for each iPhone, as described under “A device identifier for free AI credits.”
 
 ### Google
 
-Google may process information when you choose Google Sign-In. FlavorDraft may also use Google AI services for AI/visual processing where needed for supported features.
+Google may process information when you choose Google Sign-In. When you have allowed AI features, FlavorDraft uses Google AI's Gemini API to read the videos, their audio and the photo posts you import.
 
 ### OpenAI
 
-FlavorDraft may use OpenAI services for AI-assisted extraction, structured recipe processing, conversational recipe assistance, or related AI functionality.
+When you have allowed AI features, FlavorDraft uses OpenAI's API to read the pages and photographs you import or scan, to write and edit recipes (including Recreate a Dish and Draft with AI), and to draw AI recipe photos.
 
 ### RevenueCat
 
 FlavorDraft uses RevenueCat to manage and interpret App Store subscription entitlements and purchase state.
+
+### Pexels
+
+When you search for a stock photo, FlavorDraft sends the dish name you searched for to Pexels, as described under “Stock photos.”
 
 ### Meta
 
@@ -172,6 +192,7 @@ In general:
 - local app data may remain on your device until you delete it, sign out where the app clears local data, or remove the app;
 - temporary import-processing data is kept only as long as reasonably needed to complete, retry, secure, or troubleshoot an import;
 - source images cached locally may remain while the related recipe remains on your device;
+- the hashed device identifier and the record of AI features used on an iPhone are kept while they are needed to count free credits and prevent abuse;
 - service providers may retain limited transaction, security, or operational records under their own legal obligations.
 
 When you delete your FlavorDraft account from inside the app, FlavorDraft deletes the account and associated account-linked data from its active systems, except information that must be retained for legitimate legal, fraud-prevention, security, dispute, or accounting purposes. Residual copies may remain temporarily in backups until those backups cycle out.
@@ -197,6 +218,7 @@ Depending on the feature, you can:
 - remove items from your grocery list or collections;
 - choose whether to sign in or continue using supported guest functionality;
 - control notification authorization in iOS Settings;
+- allow or withdraw permission for AI features under Settings, AI & privacy;
 - sign out;
 - delete your FlavorDraft account from inside the app.
 

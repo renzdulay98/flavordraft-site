@@ -1,6 +1,6 @@
 # FlavorDraft Terms of Service
 
-**Effective date: September 11, 2026**
+**Effective date: December 20, 2026**
 
 These Terms of Service (“Terms”) govern your use of the FlavorDraft application, website, and related services (“FlavorDraft” or the “Service”).
 
@@ -14,11 +14,12 @@ FlavorDraft helps you capture, import, organize, adapt, and use recipes. Dependi
 
 - recipe imports from websites and supported social/video sources;
 - recipe scanning or photo-based recipe capture;
+- drafting a recipe from a description or photo of a dish (Recreate a Dish);
 - manual recipe creation and editing;
-- recipe organization, favorites, collections, search, and grocery-list features;
-- AI-assisted recipe extraction, clarification, and modification;
+- recipe organization, favorites, collections, search, meal planning, and grocery-list features;
+- AI-assisted recipe extraction, clarification, and modification, including Draft with AI;
 - account backup and restoration;
-- subscription-based Premium features.
+- a free plan, and subscription-based Premium features.
 
 Features may evolve over time.
 
@@ -74,7 +75,7 @@ Where available, FlavorDraft may include source attribution or a source link wit
 
 ## 6. AI-Assisted Features
 
-FlavorDraft uses artificial intelligence for features such as recipe extraction, clarification, and suggested recipe modifications.
+FlavorDraft uses artificial intelligence for features such as recipe extraction, clarification, and suggested recipe modifications. These features send what you give them to AI service providers, as described in the Privacy Policy, and only after you have allowed them in the app. You can withdraw that permission at any time in Settings; everything that is not an AI feature keeps working.
 
 AI output can be incomplete, inaccurate, or unsuitable for your circumstances. You are responsible for reviewing AI-generated or AI-assisted content before relying on it.
 
@@ -88,7 +89,23 @@ In particular:
 
 FlavorDraft may show proposed recipe changes before applying them. You remain responsible for deciding whether to accept or use those changes.
 
-## 7. Subscriptions and Premium Features
+Where FlavorDraft offers nutrition figures, a figure the recipe itself provides is shown as the recipe's, and any other figure is an estimate worked out from the recipe's ingredient list. Estimates depend on how a recipe is written, can be wrong, and are not a substitute for a product label or professional dietary advice.
+
+## 7. Free Use, AI Credits, and Premium
+
+Your cookbook does not need a subscription: saving, organizing, searching, meal planning, grocery lists, cooking, sharing, and writing or editing recipes yourself are available on the free plan.
+
+### AI credits
+
+Some AI features use AI credits. The free plan includes a weekly allowance of AI credits, shown in the app. Credits refresh each week, do not carry over, have no cash value, and cannot be sold or transferred. A request that fails, is refused, or is cancelled does not use a credit. FlavorDraft may change the allowance, and the app shows the allowance that applies to you.
+
+To keep free credits fair, the free allowance may be counted for your device as well as for your account, so that reinstalling the app or starting again as a new guest does not renew it. To keep the Service available, FlavorDraft may pause free AI requests for the rest of a day when its capacity for free use that day has been reached; a request that is paused this way is not started and does not use a credit.
+
+### Premium
+
+Premium includes broader use of AI features and features available only with Premium, as shown in FlavorDraft before you purchase. FlavorDraft Premium is intended for personal use. Automated or bulk use of its AI services, and resale of access to those services, are prohibited. This does not limit what you may do with your own recipes. To keep the Service available to everyone, FlavorDraft may apply reasonable limits to how much the AI services are used, including with Premium.
+
+### Subscriptions
 
 FlavorDraft may offer auto-renewable subscriptions through Apple's App Store.
 
@@ -133,7 +150,8 @@ You may not use FlavorDraft to:
 - access or attempt to access another user's account or data without permission;
 - interfere with, disrupt, probe, or overload FlavorDraft or its infrastructure;
 - bypass technical, subscription, access-control, rate-limit, or security measures;
-- use automated means to abuse the Service;
+- obtain additional free AI credits by creating extra accounts or identities, or by resetting or imitating a device;
+- use automated means to abuse the Service, or make automated or bulk use of, or resell access to, its AI services;
 - introduce malicious code or attempt to compromise the Service;
 - use FlavorDraft in a way that violates the terms of a third-party service or source you choose to access.
 
@@ -141,7 +159,7 @@ We may restrict or terminate access when reasonably necessary to protect users, 
 
 ## 10. Third-Party Services
 
-FlavorDraft relies on third-party services, which may include Apple, Google, Supabase, OpenAI, RevenueCat, and third-party recipe/source platforms.
+FlavorDraft relies on third-party services, which may include Apple, Google, Supabase, OpenAI, RevenueCat, Meta, Pexels, and third-party recipe/source platforms.
 
 Those services may be subject to their own terms, availability, and privacy practices.
 
@@ -165,7 +183,7 @@ If you have an active subscription, manage or cancel it separately through Apple
 
 We work to keep FlavorDraft available and reliable, but we do not guarantee uninterrupted or error-free operation.
 
-Imports, AI features, source retrieval, account services, and third-party integrations may occasionally be delayed or unavailable because of network conditions, maintenance, platform changes, third-party outages, or other factors.
+Imports, AI features, source retrieval, account services, and third-party integrations may occasionally be delayed or unavailable because of network conditions, maintenance, platform changes, third-party outages, limits set by AI service providers, or other factors. Your saved recipes and the features that do not use AI remain available when AI features are not.
 
 We may add, change, suspend, or discontinue features where reasonably necessary. If a change materially affects a paid subscription, we will handle access consistent with applicable law and App Store requirements.
 
