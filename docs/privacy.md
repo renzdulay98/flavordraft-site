@@ -4,6 +4,8 @@
 
 FlavorDraft (“FlavorDraft,” “we,” “us,” or “our”) is a recipe capture, organization, and cooking-assistance app. This Privacy Policy explains what information FlavorDraft processes, why we process it, how it is shared, how long it is kept, and the choices available to you.
 
+This policy describes FlavorDraft 3.0 and later. In earlier versions of the app, AI features do not ask for permission before they first share anything, there are no free AI credits (so no device identifier or DeviceCheck token is used for them), and Describe a Dish, which became Recreate a Dish, does not take a photograph of the dish.
+
 If you have questions about this policy or your data, contact us at **support@flavordraft.app**.
 
 ## 1. Information We Process
@@ -68,7 +70,7 @@ User-provided images are treated separately from third-party source thumbnails a
 
 ### Stock photos
 
-When you look for a stock photo for a recipe, the dish name you search for is sent through FlavorDraft's servers to Pexels, which returns matching photos. Nothing else about you or the recipe is sent with it.
+When you look for a stock photo for a recipe, a few words from the recipe's title, or the words you type instead, are sent through FlavorDraft's servers to Pexels, which returns matching photos. When a recipe imported from a social media post has no usable picture of its own, FlavorDraft's servers may likewise ask Pexels for one with a few words from the recipe's title. Nothing else about you or the recipe is sent with these searches, and FlavorDraft keeps no record of them. The photos are then loaded from Pexels, which receives the standard technical information described under “Technical and service information,” such as your device's IP address.
 
 ### AI features
 
@@ -168,7 +170,7 @@ FlavorDraft uses RevenueCat to manage and interpret App Store subscription entit
 
 ### Pexels
 
-When you search for a stock photo, FlavorDraft sends the dish name you searched for to Pexels, as described under “Stock photos.”
+FlavorDraft sends Pexels a few words to search for stock photos, and the photos are loaded from Pexels, as described under “Stock photos.”
 
 ### Meta
 

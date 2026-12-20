@@ -4,6 +4,8 @@
 
 These Terms of Service (“Terms”) govern your use of the FlavorDraft application, website, and related services (“FlavorDraft” or the “Service”).
 
+These Terms describe FlavorDraft 3.0 and later. Earlier versions of the app have no free plan, AI credits or Meal Plan, their AI features do not ask for permission before they first share anything, and Describe a Dish, which became Recreate a Dish, does not take a photograph of the dish.
+
 By using FlavorDraft, you agree to these Terms. If you do not agree, do not use the Service.
 
 Questions about these Terms can be sent to **support@flavordraft.app**.
