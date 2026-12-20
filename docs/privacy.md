@@ -70,7 +70,7 @@ User-provided images are treated separately from third-party source thumbnails a
 
 ### Stock photos
 
-When you look for a stock photo for a recipe, a few words from the recipe's title, or the words you type instead, are sent through FlavorDraft's servers to Pexels, which returns matching photos. When a recipe imported from a social media post has no usable picture of its own, FlavorDraft's servers may likewise ask Pexels for one with a few words from the recipe's title. Nothing else about you or the recipe is sent with these searches, and FlavorDraft keeps no record of them. The photos are then loaded from Pexels, which receives the standard technical information described under “Technical and service information,” such as your device's IP address.
+When you look for a stock photo for a recipe, a few words from the recipe's title, or the words you type instead, are sent through FlavorDraft's servers to Pexels, which returns matching photos. When a recipe imported from a social media post has no usable picture of its own, FlavorDraft's servers may likewise ask Pexels for one with a few words from the recipe's title. Nothing else about you or the recipe is sent with these searches, and FlavorDraft keeps no record of them. The photos are then loaded from Pexels, which receives the standard technical information described under “Technical and service information,” such as your device's IP address. Pexels keeps the answer to a search for up to 24 hours, so that the same search can be answered again, and handles what it receives under its own privacy policy.
 
 ### AI features
 
@@ -170,7 +170,7 @@ FlavorDraft uses RevenueCat to manage and interpret App Store subscription entit
 
 ### Pexels
 
-FlavorDraft sends Pexels a few words to search for stock photos, and the photos are loaded from Pexels, as described under “Stock photos.”
+FlavorDraft sends Pexels a few words to search for stock photos, and the photos are loaded from Pexels, as described under “Stock photos.” Pexels handles what it receives under its own privacy policy.
 
 ### Meta
 
