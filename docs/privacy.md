@@ -19,6 +19,7 @@ FlavorDraft can be used before you sign in. When you use the app as a guest, we 
 If you choose to create or connect an account, we may process:
 
 - your FlavorDraft preferred name or nickname;
+- your name, if Apple or Google shares it when you sign in;
 - identifiers associated with Sign in with Apple or Google Sign-In;
 - an email address if your sign-in provider makes it available to FlavorDraft;
 - your account identifier and authentication/session information;
@@ -70,7 +71,7 @@ User-provided images are treated separately from third-party source thumbnails a
 
 ### Stock photos
 
-When you look for a stock photo for a recipe, a few words from the recipe's title, or the words you type instead, are sent through FlavorDraft's servers to Pexels, which returns matching photos. When a recipe imported from a social media post has no usable picture of its own, FlavorDraft's servers may likewise ask Pexels for one with a few words from the recipe's title. Nothing else about you or the recipe is sent with these searches, and FlavorDraft keeps no record of them. The photos are then loaded from Pexels, which receives the standard technical information described under “Technical and service information,” such as your device's IP address. Pexels keeps the answer to a search for up to 24 hours, so that the same search can be answered again, and handles what it receives under its own privacy policy.
+When you look for a stock photo for a recipe, a few words from the recipe's title, or the words you type instead, are sent through FlavorDraft's servers to Pexels, which returns matching photos. When a recipe imported from a social media post has no usable picture of its own, FlavorDraft's servers may likewise ask Pexels for one with a few words from the recipe's title. Nothing else about you or the recipe is sent with these searches, and FlavorDraft does not keep the words searched for. The photos are then loaded from Pexels, which receives the standard technical information described under “Technical and service information,” such as your device's IP address. Pexels keeps the answer to a search for up to 24 hours, so that the same search can be answered again, and handles what it receives under its own privacy policy.
 
 ### AI features
 
@@ -90,7 +91,7 @@ AI processing is used to provide features such as recipe extraction, recipe clar
 
 ### Nutrition estimates
 
-Where FlavorDraft offers nutrition estimates, the ingredient lines and servings of the recipe are sent to FlavorDraft's own servers, which work the estimate out from the U.S. Department of Agriculture's food data. No AI service provider is involved, nothing about the recipe is kept on the servers, and the estimate is kept on your device.
+Where FlavorDraft offers nutrition estimates, the ingredient lines and servings of the recipe are sent to FlavorDraft's own servers, which work the estimate out from the U.S. Department of Agriculture's food data. No AI service provider is involved in these estimates, the ingredient lines are not kept on the servers (only a record that an estimate was made for the recipe), and the estimate is kept on your device. Separately, a recipe FlavorDraft drafts with AI (in Recreate a Dish, or from photographs of a package) may come with the AI service's own nutrition estimate, labelled as an estimate.
 
 ### A device identifier for free AI credits
 
@@ -111,11 +112,15 @@ FlavorDraft does not receive your full payment-card details from Apple.
 
 ### Notifications
 
-If you enable notifications, FlavorDraft processes your notification preferences so it can deliver the types of notifications you choose to receive. iOS controls whether FlavorDraft is authorized to send notifications.
+If you enable notifications, FlavorDraft processes your notification preferences so it can deliver the types of notifications you choose to receive. iOS controls whether FlavorDraft is authorized to send notifications. So that an import can finish while you are in another app, the app also registers this iPhone's push tokens with FlavorDraft's servers, with an identifier for this installation and the app version, whether or not you allow notifications. Import notifications and Live Activities can show the recipe's title, and are delivered through Apple. Push tokens not used for 180 days are deleted, and all of them are deleted with your account.
 
 ### Technical and service information
 
 When FlavorDraft communicates with its backend or service providers, standard technical information may be processed for security, reliability, and troubleshooting, such as request metadata, IP address, app version, device/operating-system information, and error information.
+
+### How the app is used
+
+FlavorDraft records how its features are used, for example that onboarding was finished, an import was started or failed, a paywall was shown or a purchase was made, with a random identifier for this installation, your account identifier if you have signed in, your plan, the app version, the kind of iPhone, its iOS version and its language. These records never include your recipes, links, searches, messages, name or email address. FlavorDraft also records which AI features each account used, when, and what they cost, to keep AI spending within limits, count free AI credits where they apply, and prevent abuse.
 
 ### Advertising measurement
 
@@ -138,6 +143,7 @@ We use information described above to:
 - measure whether FlavorDraft's ads on Meta's services lead to app installs and app opens;
 - protect the service from abuse, fraud, and security threats;
 - diagnose errors and improve service reliability;
+- understand how FlavorDraft is used and improve it;
 - comply with legal obligations.
 
 We do not use your recipe content for third-party targeted advertising.
@@ -146,7 +152,7 @@ We do not sell your personal information.
 
 ## 3. Service Providers and Third Parties
 
-FlavorDraft relies on third-party services to operate certain features. Except as described for Meta below, these providers process information only as needed for the services they provide, subject to their own terms and privacy obligations.
+FlavorDraft relies on third-party services to operate certain features. Except as described for Meta and Pexels below, these providers process information only as needed for the services they provide, subject to their own terms and privacy obligations.
 
 ### Supabase
 
@@ -170,7 +176,7 @@ FlavorDraft uses RevenueCat to manage and interpret App Store subscription entit
 
 ### Pexels
 
-FlavorDraft sends Pexels a few words to search for stock photos, and the photos are loaded from Pexels, as described under “Stock photos.” Pexels handles what it receives under its own privacy policy.
+FlavorDraft sends Pexels a few words to search for stock photos, and the photos are loaded from Pexels, as described under “Stock photos.” Pexels handles what it receives under its own privacy policy, which says it may use search terms to improve its search.
 
 ### Meta
 
@@ -191,7 +197,9 @@ We retain information for as long as reasonably necessary to provide FlavorDraft
 In general:
 
 - account-linked recipes, profile information, preferences, and synced content are kept while your account is active;
-- local app data may remain on your device until you delete it, sign out where the app clears local data, or remove the app;
+- local app data may remain on your device until you delete it, sign out where the app clears local data, or remove the app, except the identifier for free AI credits, which iOS keeps in the Keychain after the app is removed, until the iPhone is erased;
+- records of how the app is used are kept to understand and improve FlavorDraft; after you delete your account, they are kept without your account identifier;
+- records of which AI features an account used, and their cost, are kept for about three months;
 - temporary import-processing data is kept only as long as reasonably needed to complete, retry, secure, or troubleshoot an import;
 - source images cached locally may remain while the related recipe remains on your device;
 - the hashed device identifier and the record of AI features used on an iPhone are kept while they are needed to count free credits and prevent abuse;
