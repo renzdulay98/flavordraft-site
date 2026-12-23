@@ -75,7 +75,7 @@ When you look for a stock photo for a recipe, a few words from the recipe's titl
 
 ### AI features
 
-FlavorDraft's AI features are importing a recipe from a link or a shared post, scanning a recipe page or a package, Recreate a Dish, Draft with AI, and AI recipe photos. **FlavorDraft asks for your permission before any of them shares anything for the first time**, and you can withdraw it at any time under Settings, AI & privacy. Without it, nothing is sent to an AI service provider, and your recipes, collections, Meal Plan, grocery list and every other feature work as before.
+FlavorDraft's AI features are importing a recipe from a link or a shared post, scanning a recipe page or a package, Recreate a Dish, Draft with AI, AI recipe photos, and help reading a recipe's ingredients for its nutrition estimate. **FlavorDraft asks for your permission before any of them shares anything for the first time**, and you can withdraw it at any time under Settings, AI & privacy. Without it, nothing is sent to an AI service provider, and your recipes, collections, Meal Plan, grocery list and every other feature work as before.
 
 When you use one of these features, FlavorDraft's servers send what is needed to complete your request to an AI service provider: OpenAI or Google (see section 3). Depending on the feature, this includes:
 
@@ -83,7 +83,8 @@ When you use one of these features, FlavorDraft's servers send what is needed to
 - photographs you take or choose: recipe pages, packaging, or a photograph of a dish for Recreate a Dish;
 - the description you write for Recreate a Dish, and the choices you make for a recipe FlavorDraft drafts for you (in Recreate a Dish, or from photographs of a package), such as a diet, restrictions, servings and ingredients to leave out;
 - the recipe you are working on in Draft with AI, your message and the earlier messages in that conversation;
-- a recipe's title and up to five of its ingredients, to draw an AI recipe photo.
+- a recipe's title and up to five of its ingredients, to draw an AI recipe photo;
+- a recipe's ingredient lines, steps and servings, for its nutrition estimate.
 
 FlavorDraft does not send your name, email address or account identifier to these providers with your request.
 
@@ -91,7 +92,7 @@ AI processing is used to provide features such as recipe extraction, recipe clar
 
 ### Nutrition estimates
 
-Where FlavorDraft offers nutrition estimates, the ingredient lines and servings of the recipe are sent to FlavorDraft's own servers, which work the estimate out from the U.S. Department of Agriculture's food data. No AI service provider is involved in these estimates, the ingredient lines are not kept on the servers (only a record that an estimate was made for the recipe), and the estimate is kept on your device. Separately, a recipe FlavorDraft drafts with AI (in Recreate a Dish, or from photographs of a package) may come with the AI service's own nutrition estimate, labelled as an estimate.
+Where FlavorDraft offers nutrition estimates, the ingredient lines, steps and servings of the recipe are sent to FlavorDraft's own servers, which work the estimate out from the U.S. Department of Agriculture's food data. If you have allowed AI features, the lines FlavorDraft's own reader cannot read with confidence are also read by OpenAI, which only chooses which of USDA's foods a line names and which amount the recipe writes for it; the figures always come from USDA's data, never from the AI. What it found for each line (a food and a weight, never the recipe's words) is kept on FlavorDraft's servers for up to 30 days, apart from your account, so that the same recipe is not sent again. Without AI features no AI service provider is involved in these estimates. The ingredient lines are not kept on the servers (only a record that an estimate was made for the recipe), and the estimate is kept on your device. Separately, a recipe FlavorDraft drafts with AI (in Recreate a Dish, or from photographs of a package) may come with the AI service's own nutrition estimate, labelled as an estimate.
 
 ### A device identifier for free AI credits
 
@@ -168,7 +169,7 @@ Google may process information when you choose Google Sign-In. When you have all
 
 ### OpenAI
 
-When you have allowed AI features, FlavorDraft uses OpenAI's API to read the pages and photographs you import or scan, to write and edit recipes (including Recreate a Dish and Draft with AI), and to draw AI recipe photos.
+When you have allowed AI features, FlavorDraft uses OpenAI's API to read the pages and photographs you import or scan, to write and edit recipes (including Recreate a Dish and Draft with AI), to draw AI recipe photos, and to help read a recipe's ingredients for its nutrition estimate.
 
 ### RevenueCat
 
