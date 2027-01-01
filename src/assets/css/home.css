@@ -1356,3 +1356,29 @@
     transform: translateY(var(--ty, 0px)) rotate(var(--r, 0deg));
   }
 }
+
+/* --------------------------------------------------------------------------
+   14 · Footer: the PeerPush badge, on this page only. Last, under the legal
+   lines; from 62em it takes the empty right-hand side beside them instead.
+   -------------------------------------------------------------------------- */
+
+.colophon__peerpush {
+  justify-self: start;
+  margin-top: var(--s4);
+}
+
+.colophon__peerpush a {
+  display: block;
+}
+
+@media (min-width: 62em) {
+  .colophon__legal {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--s7);
+  }
+
+  .colophon__peerpush {
+    grid-area: 1 / 2 / span 2;
+    margin-top: 0;
+  }
+}

@@ -113,6 +113,24 @@
     <div class="colophon__legal">
       <p>© {{ site.legal.copyrightYear }}{% if build.year > (site.legal.copyrightYear | int) %}–{{ build.year }}{% endif %} FlavorDraft. All rights reserved.</p>
       <p>{{ site.legal.appleCredit | escape | replace("iPhone Duo", '<span class="nowrap">iPhone Duo</span>') | replace("App Store", '<span class="nowrap">App Store</span>') | safe }}</p>
+      {%- if canonical == "/" %}
+      {# PeerPush's own embed code, as supplied: it checks the link and the image URL. #}
+      <div class="colophon__peerpush">
+        <a href="https://peerpush.com/p/flavordraft"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://peerpush.com/p/flavordraft/badge.png"
+            alt="FlavorDraft on PeerPush"
+            width="230"
+            height="65"
+            loading="lazy"
+            style="width: 230px; height: auto;"
+          />
+        </a>
+      </div>
+      {%- endif %}
     </div>
   </div>
 </footer>
